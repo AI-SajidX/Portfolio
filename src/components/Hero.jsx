@@ -32,7 +32,7 @@ const SOCIAL_LINKS = [
   },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/feed/",
+    href: "https://www.linkedin.com/in/ahmed-ibrahim-sajid/",
     icon: FaLinkedinIn,
   },
   {
